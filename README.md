@@ -61,5 +61,4 @@ We understand that your data is your most valuable asset. The Noyon Edition is e
 **Copyright:** © 2026 Noyon Edition. All Rights Reserved.
 
 *This software is distributed "as is" under the MIT License. Contributions and feedback are welcome via the GitHub Issues tab.*
-
 *If you find this utility helpful, please consider starring this repository to support the Noyon Edition ecosystem.*
